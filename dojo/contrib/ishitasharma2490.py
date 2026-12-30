@@ -1,4 +1,5 @@
 def to_binary(n: int) -> str:
+    """Return the binary representation of a non-negative integer as a string."""
     if n < 0:
         raise ValueError("Number must be non-negative")
 
